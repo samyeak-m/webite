@@ -1,0 +1,174 @@
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.modal-content {
+    scrollbar-width: none;
+    position: fixed;
+    max-height: 55dvh;
+    overflow: scroll;
+    top: 20dvh;
+    left: 3dvh;
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    width: 90%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    
+}
+.managepremiumtable-header{
+    background-color: #f1f3f5;
+    color: #333;
+    position: sticky;
+    top: 0;
+    height: 36px;
+}
+#productForm{
+    overflow: scroll;
+    scrollbar-width: none;
+}
+
+#productTableContainer{
+    scrollbar-width: none;
+    max-height: 39dvh;
+    overflow-y: scroll;
+
+}
+
+.close {
+    color: #aaa;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.product-form-actions{
+    background-color: white;
+    width: 88dvw;
+}
+.close:hover,
+.close:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#editableProductsTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#editableProductsTable th,
+#editableProductsTable td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+#editableProductsTable th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+
+#editableProductsTable tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#editableProductsTable tr:hover {
+    background-color: #f1f1f1;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#addbutton {
+    background-color: #28a745;
+    color: white;
+}
+
+#addbutton:hover {
+    background-color: #218838;
+}
+
+#saveproduct {
+    background-color: #007bff;
+    color: white;
+}
+
+#saveproduct:hover {
+    background-color: #0056b3;
+}
+
+#editproduct {
+    background-color: #ffc107;
+    color: black;
+}
+
+#editproduct:hover {
+    background-color: #e0a800;
+}
+
+.delete {
+    background-color: #dc3545;
+    color: white;
+}
+
+.delete:hover {
+    background-color: #c82333;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+    padding: 8px;
+    margin: 5px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input[type="file"] {
+    margin-top: 10px;
+}
+
+.image-preview {
+    display: none;
+    margin-top: 10px;
+    width: 60px;
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+@media screen and (min-width: 1080px) {
+    .modal-content {
+               width: 91%;
+               max-height: 80dvh;
+               left: 5%;
+               overflow: scroll;
+               top: 3dvh;
+    }
+
+    #productTableContainer{
+        max-height: 60dvh;
+    
+    }
+}

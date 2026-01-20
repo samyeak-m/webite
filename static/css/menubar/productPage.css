@@ -1,0 +1,31 @@
+header {
+    background-color: var(--headcolor) !important;
+}
+
+.dropdown-content {
+    background-color: var(--headcolor) !important;
+
+}
+
+.product_main {
+    width: 100dvw;
+    padding-top: 90px;
+
+}
+
+.product_main>h1 {
+    text-align: center;
+    font: var(--headfont);
+    color: var(--primarycolor);
+}
+
+.product_list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-gap: 20px;
+    padding: 20px;
+}
+
+.product-footer{
+    margin-top: 157px;
+}

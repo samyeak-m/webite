@@ -1,0 +1,493 @@
+.data-table,
+.memberdata-table,
+.managedata-table {
+  width: 90%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  table-layout: auto;
+  border-spacing: 0;
+  padding: 0px 5px;
+  box-shadow: #21252959 8px 8px 7px 2px;
+  position: relative;
+  top: 2rem;
+  text-align: center;
+}
+.managedata-table {
+  top: 0;
+}
+
+.data-table th,
+.data-table td,
+.memberdata-table th,
+.memberdata-table td,
+.managedata-table th,
+.managedata-table td {
+  border: 1px solid #dee2e6;
+  padding: 10px;
+  text-align: center;
+}
+
+.data-table th,
+.memberdata-table th,
+.managedata-table th {
+  background-color: #f1f3f5;
+  color: #333;
+  position: sticky;
+  top: 0;
+  height: 36px;
+}
+
+.col-description {
+  text-align: left !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: normal;
+  min-width: 400px;
+}
+
+.col-select {
+  width: 50px;
+  padding: 0;
+}
+
+.col-image {
+  width: 150px;
+  height: 150px;
+}
+
+.col-category,
+.colh-category,
+.col-name {
+  width: fit-content;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.data-container,
+.managedata-container,
+.dashboarddata-container {
+  width: 95%;
+  margin: auto;
+  background: white;
+  border-radius: 12px;
+  height: 95vh;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.managedata-container {
+  position: fixed;
+  top: 255px;
+  height: 65vh;
+  width: 100%;
+}
+.dashboarddata-container{
+    height: 100dvh;
+    margin-top: 320px;
+}
+
+h1 {
+  font-size: 28px;
+  text-align: center;
+  color: #333;
+  margin: 20px 0;
+}
+
+.stats-grid,.memberstats-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  overflow-y: hidden;
+  background-color: white;
+  width: 100dvw;
+} 
+.memberstats-grid{
+    width: 93dvw;
+}
+
+.stat-card {
+  width: 250px;
+  height: 150px;
+  background-color: #e9ecef;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.stat-card h2 {
+  color: #444;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.stat-card p {
+  font-size: 26px;
+  font-weight: bold;
+  color: #222;
+}
+
+#regular-product-btn,
+#premium-product-btn,
+#total-user-btn {
+  background-color: #e4e4e480;
+  color: #333;
+  border: 2px solid #e4e4e480;
+  transition: background-color 0.3s;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+#regular-product-btn:hover,
+#premium-product-btn:hover,
+#total-user-btn:hover {
+  background-color: #adadad;
+}
+
+.user-action {
+  padding: 8px 16px;
+  margin-right: 8px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  width: 100%;
+  max-width: 120px;
+  white-space: nowrap;
+}
+
+.btn-activate {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn-activate:hover {
+  background-color: #218838;
+}
+
+.btn-suspend {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.btn-suspend:hover {
+  background-color: #e0a800;
+}
+
+.btn-delete {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-delete:hover {
+  background-color: #c82333;
+}
+
+.status-active {
+  color: green;
+  font-weight: bold;
+}
+
+.status-suspended {
+  color: #ffc107;
+  font-weight: bold;
+}
+
+.status-deleted {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+.filter-container {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+#searchInput,
+#categoryFilter {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 250px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  background-color: #fff;
+  margin: 10% auto;
+  padding: 30px;
+  width: 50%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.close-button {
+  float: right;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close-button:hover {
+  color: red;
+}
+
+.form input {
+  display: block;
+  width: 100%;
+  margin: 15px 0;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.form button {
+  background-color: #007bff;
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.form button:hover {
+  background-color: #0056b3;
+}
+
+@media (max-width: 768px) {
+    .data-table, .memberdata-table, .managedata-table {
+        width: 100%;
+        top: 15.5rem;
+        font-size: 14px;
+    }
+   .memberdata-table{
+        top: 11dvh;
+        height: 63dvh;
+        overflow: scroll;
+    }
+    .managedata-container{
+        height: 61dvh;
+    }
+    .managedata-table{
+        top: 0;   
+    }
+    .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        padding-left: 5px;
+        padding-top: 10px;
+        background-color: white;
+    }
+    
+    .stat-card {
+        width: 29dvw;
+        height: 70px;
+        padding: 3px;
+    }
+    
+    .stat-card h2 {
+        font-size: 13px;
+    }
+    
+    .stat-card p {
+        font-size: 13px;
+        margin-top: 10px;
+    }
+    
+    .col-description {
+        min-width: 250px;
+    }
+    
+    .col-image {
+        height: 100px;
+        width: 100px;
+    }
+    
+    .user-action {
+        margin-top: 5px;
+        display: block;
+        padding: 6px 12px;
+        font-size: 14px;
+        max-width: 100px;
+    }
+    
+    .filter-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    #searchInput,
+    #categoryFilter {
+        width: 100%;
+        padding: 8px;
+        font-size: 14px;
+    }
+    
+    .modal-content {
+        width: 90%;
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+    
+    .premiumtable-header, .producttable-header {
+        top: 250px;
+    }
+    
+    .data-container {
+        height: 85dvh;
+    }
+#product-table-body{
+
+    top: 15px;
+}
+.dashboarddata-container{
+    margin-left: 5px;
+    height: 64dvh;
+    margin-top: 12dvh;
+}
+}
+
+@media (min-width: 1024px) {
+  .member-title {
+    margin-top: 10px;
+    font-size: 40px;
+  }
+  .stat-card {
+    display: flex;
+    height: 150px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .stat-card h2 {
+    font-size: 26px;
+  }
+
+  .stat-card p {
+    font-size: 26px;
+  }
+
+  .stats-grid {
+    justify-content: center;
+    display: flex;
+  }
+
+  .data-table {
+    width: 90%;
+    top: 9.5rem;
+  }
+  .colh-description,
+  .col-description {
+    min-width: 61dvw;
+  }
+  .col-image {
+    height: 100px;
+    width: 100px;
+  }
+  .premiumtable-header,
+  .producttable-header {
+    top: 180px;
+  }
+
+  .data-container {
+    height: 95dvh;
+  }
+
+  .form-row {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 15px;
+    position: relative;
+  }
+
+  .form-row input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+
+  .remove-row {
+    position: absolute;
+    right: -25px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    color: #dc3545;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 1;
+    padding: 0;
+    width: auto;
+    height: auto;
+  }
+
+  .remove-row:hover {
+    color: #c82333;
+    background-color: transparent;
+  }
+
+  #addRowButton {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+  }
+
+  #addRowButton:hover {
+    background-color: #0056b3;
+  }
+
+  form button[type="submit"] {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+  }
+
+  form button[type="submit"]:hover {
+    background-color: #218838;
+  }
+}
+

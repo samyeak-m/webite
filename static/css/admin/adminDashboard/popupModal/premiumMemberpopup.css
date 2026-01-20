@@ -1,0 +1,187 @@
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+.modal-content {
+  background-color: #fff;
+  margin: 10% auto;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.modelButtons {
+  display: flex;
+}
+
+.memberModal-content {
+  width: 96%;
+  position: fixed;
+  left: 2dvw;
+}
+
+.form-row {
+  width: 175dvw;
+}
+
+.form-rowRegister {
+  display: flex;
+  width: 100%;
+  align-items: center;
+}
+
+.removeRegister-row {
+  background-color: #ff4d4d;
+}
+
+.removeRegister-row {
+  padding: 8px 14px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+}
+
+.add-actionBarButton {
+  height: 38px;
+}
+
+#registerFormContainer {
+  overflow: scroll;
+  scrollbar-width: none;
+  max-height: 60dvh;
+}
+
+.remove-row {
+  margin-left: 5px;
+  border: none;
+  background: none;
+}
+
+.form-rowEdit {
+  width: 100%;
+  display: flex;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.memberModalEdit-content {
+  width: 95%;
+  position: fixed;
+  left: 2dvw;
+  scrollbar-width: none;
+}
+
+.resetModal-content {
+  width: 500px;
+}
+
+.modalButtons {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.buttons-width {
+  width: 150px;
+  margin-right: 10px;
+  background-color: #28a745;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.modelsavebtn {
+  background-color: #28a745;
+  color: white;
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+}
+
+@media (min-width: 768px) {
+  #registerFormContainer {
+    max-height: 70dvh;
+  }
+
+  .memberModal-content {
+    width: 91%;
+    left: 4dvw;
+  }
+
+  .memberModalEdit-content {
+    width: 74dvw;
+    left: 13dvw;
+    max-height: 80dvh;
+  }
+
+  .form-rowEdit {}
+
+  .resetModal-content {
+    width: 80%;
+  }
+
+  .reset-password-btn {
+    background-color: red;
+    min-width: 30px;
+  }
+}
+
+@media (min-width: 1024px) {
+  #registerFormContainer {
+    max-height: 35dvh;
+  }
+
+  .memberModal-content {
+    width: 57%;
+    left: 22dvw;
+  }
+
+  .form-row {
+    width: 37dvw;
+  }
+
+  .remove-row {
+    margin-left: 5px;
+    border: none;
+    background: none;
+    right: 0;
+    color: #dc3545;
+    cursor: pointer;
+    position: relative;
+  }
+
+  .memberModalEdit-content {
+    width: 43dvw;
+    position: fixed;
+    top: -14dvh;
+    max-height: 90dvh;
+    left: 28dvw;
+    overflow-y: scroll;
+  }
+
+  .resetModal-content {
+    width: 40%;
+  }
+
+  .modal-header {
+    display: flex;
+    justify-content: space-between;
+  }
+}

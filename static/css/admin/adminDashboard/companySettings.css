@@ -1,0 +1,313 @@
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+#companySettings-container-main {
+  background-color: var(--primary-background-color);
+  padding-top: var(--paddingForNav);
+  height: 100dvh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+#companySettings-container {
+  margin-top: 0.5rem;
+  width: 95%;
+  background-color: var(--theme-color);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0.5rem;
+  border-radius: 15px;
+}
+
+#logo-preview,
+#about-logo-preview,
+#owner-logo-preview {
+  margin-block: 10px;
+  height: 150px;
+  width: 150px;
+  overflow: hidden;
+  border: 1px solid black;
+  border-radius: 5px;
+  object-fit: scale-down;
+  padding: 5px;
+}
+
+#about-logo-preview img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.labels {
+  margin-top: 10px;
+  padding: 10px;
+}
+
+.input-sections {
+  width: 100%;
+  height: 35px;
+  border-radius: 5px;
+  border: none;
+  padding-left: 0.5rem;
+}
+
+.aboutus-container {
+  margin-top: 0.5rem;
+  width: 95%;
+  background-color: var(--theme-color);
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem;
+  border-radius: 15px;
+}
+
+.image-slider-container {
+  margin-top: 0.5rem;
+  width: 95%;
+  background-color: var(--theme-color);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0.5rem;
+  border-radius: 15px;
+}
+
+.imageContainer {
+  position: relative;
+  width: 200px;
+  margin: 10px 0;
+  border-radius: 5px;
+  overflow: hidden;
+  border: 1px solid black;
+  padding: 5px;
+  height: 150px;
+}
+
+.slider-image {
+  width: 100%;
+  height: 100%;
+  object-fit: scale-down;
+}
+
+.image-actions {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  gap: 6px;
+  z-index: 10;
+}
+
+.editButton,
+.deleteButton {
+  background-color: rgba(0, 0, 0, 0.6);
+  border: none;
+  color: white;
+  padding: 6px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.editButton:hover,
+.deleteButton:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.companysetting-imgcontainer {
+  height: 525px;
+  width: 90dvw;
+  overflow: hidden;
+}
+
+.image-scroll-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  overflow: hidden;
+  padding-bottom: 10px;
+  width: 100%;
+  scroll-behavior: smooth;
+  justify-content: flex-start;
+}
+
+.image-scroll-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.image-scroll-wrapper::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 10px;
+}
+
+.image-scroll-wrapper::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.file-upload-container {
+  margin-top: 20px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.file-upload-container .labels {
+  margin-bottom: 10px;
+}
+
+.file-upload-input {
+  width: 80%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.upload-button {
+  background-color: var(--primarycolor);
+  color: white;
+  width: fit-content;
+  height: fit-content;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  margin: 15px auto;
+  padding: 10px;
+}
+
+.upload-button:hover {
+  background-color: rgb(70, 70, 220);
+}
+
+.aboutlogo-con {
+  display: flex;
+  flex-direction: column;
+}
+
+.companylogo-con {
+  display: flex;
+  flex-direction: column;
+}
+
+#aboutUsMessage,
+#proprieterMessage {
+  width: 100%;
+  height: 100px;
+  border-radius: 5px;
+  border: none;
+  padding-left: 0.5rem;
+  padding-top: 0.5rem;
+  resize: none;
+}
+
+@media (min-width: 768px) {
+  .labels {
+    font-size: larger;
+  }
+
+  .input-sections {
+    width: 70%;
+    height: 2.5rem;
+  }
+
+  #submit-button {
+    width: 20%;
+  }
+
+  #aboutUsMessage,
+  #proprieterMessage {
+    width: 70%;
+    height: 6rem;
+  }
+
+  .aboutlogo-con {
+    gap: 50px;
+    flex-direction: row;
+  }
+
+  .companylogo-con {
+    gap: 50px;
+    flex-direction: row;
+  }
+}
+
+.slider-column {
+  flex: 1;
+  min-width: 220px;
+  display: flex;
+  overflow-x: scroll;
+  gap: 15px;
+  scrollbar-width: none;
+}
+
+.slider-column h3 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+@media (min-width: 1024px) {
+  .labels {
+    font-size: large;
+  }
+
+  .input-sections {
+    width: 90%;
+    height: 2rem;
+  }
+
+  #submit-button {
+    width: fit-content + 10px;
+  }
+
+  .aboutlogo-con {
+    gap: 50px;
+    flex-direction: row;
+  }
+
+  .companylogo-con {
+    gap: 50px;
+    flex-direction: row;
+  }
+
+  #aboutUsMessage,
+  #proprieterMessage {
+    height: 30px;
+    width: 90%;
+    height: 6rem;
+  }
+
+  .image-slider-container {
+    height: 700px;
+    width: 45%;
+    gap: 4px;
+  }
+
+  #companySettings-container {
+    width: 45%;
+    gap: 4px;
+  }
+
+  .aboutus-container {
+    width: 45%;
+    gap: 4px;
+  }
+
+  #about-logo-preview,
+  #owner-logo-preview {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+}

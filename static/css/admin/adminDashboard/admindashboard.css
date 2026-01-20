@@ -1,0 +1,55 @@
+html {
+    height: 100dvh;
+    overflow: hidden;
+}
+
+.data-table {
+    min-width: 0px;
+    top: 0 !important;
+    box-shadow: none;
+    scrollbar-width: none;
+}
+
+.stat-card.active {
+    background-color: #adadad !important;
+    color: white !important;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+
+@media (max-width: 768px) {}
+
+.dashboardpage-intro {
+    display: flex;
+    position: sticky;
+    top: 5rem;
+    justify-content: center;
+    flex-direction: column;
+}
+
+@media (width >= 1024px) {
+
+    #user-table th,
+    #user-table td {
+        width: 90dvw !important;
+    }
+
+    .data-table {
+        min-width: 0px;
+        height: 55dvh;
+        top: 0dvh;
+        padding: 0px;
+        overflow: scroll;
+
+    }
+
+    .data-container {
+        height: 95vh;
+    }
+
+    .dashboardpage-intro {
+        position: fixed;
+    }
+
+
+}

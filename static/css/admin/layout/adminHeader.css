@@ -1,0 +1,271 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --font: sans-serif;
+  --textcolor: rgba(35, 31, 32, 1);
+  --primary-background-color: white;
+  --primary-color: rgb(7, 30, 70);
+  --theme-color: whitesmoke;
+  --primary-padding: 10px;
+  --paddingForNav: 100px;
+  --notificationcolor: rgb(214, 48, 49);
+  --successbutton: rgba(25, 135, 84, 1);
+  --editbuttoncolor: rgb(77, 104, 169);
+  --primarycolor: rgb(7, 30, 70);
+  --suspendbuttoncolor: #ffc107;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--primary-background-color);
+}
+
+#navbarMobile {
+  display: flex;
+  font-size: 35px;
+  padding: var(--primary-padding);
+  justify-content: space-between;
+  align-items: center;
+  width: 100dvw;
+  height: 5rem;
+  background-color: var(--theme-color);
+  position: fixed;
+  z-index: 11;
+  top: 0;
+}
+
+#hamburger-button:hover {
+  cursor: pointer;
+}
+
+#navLogo {
+  height: auto;
+  width: 70px;
+}
+
+#navLogo img {
+ height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#navLogout-button {
+  font-size: 20px;
+  padding-right: 5px;
+  cursor: pointer;
+}
+
+#search-area input {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  padding-left: 5px;
+}
+
+#categoryBar {
+  display: none;
+}
+
+#actionBar {
+  padding: var(--primary-padding);
+  padding-left: 0;
+  padding-top: 5.5rem;
+  height: 11.5rem;
+  width: 100dvw;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background: white;
+}
+.fixed {
+  position: fixed;
+  top: 0;
+  z-index: 9;
+  background-color: white;
+}
+
+.managesearch {
+  width: 59dvw;
+}
+.actionBarButton {
+  margin-left: 10px;
+  height: 2rem;
+  width: 5rem;
+  border-radius: 5px;
+  border: none;
+}
+.p-title {
+  flex-basis: 50%;
+  text-align: center;
+  font-size: 28px;
+  color: #000;
+  font-weight: bold; 
+}
+
+.left-actionBar {
+  display: flex;
+}
+
+.right-actionBar {
+  display: flex;
+}
+
+.filter {
+  display: flex;
+  gap: 20px;
+}
+
+.add-actionBarButton,
+.edit-actionBarButton,
+.delete-actionBarButton {
+  padding: 2px 22px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  height: 38px;
+}
+
+.add-actionBarButton {
+  background-color: var(--successbutton);
+  color: white;
+  height: auto;
+}
+
+.edit-actionBarButton {
+  background-color: var(--editbuttoncolor);
+  color: white;
+}
+
+.delete-actionBarButton {
+  background-color: var(--notificationcolor);
+  color: white;
+}
+
+#tools-button {
+  font-size: 1.5rem;
+}
+
+.sidebar {
+  top: 0;
+  padding-top: 5px;
+  width: 70%;
+  background-color: whitesmoke;
+  color: var(--textcolor);
+  height: 100vh;
+  z-index: 100;
+  position: fixed;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+}
+
+.sidebar.active {
+  transform: translateX(0);
+}
+
+.sidebar-brand {
+  padding: 20px 15px;
+  text-align: center;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sidebar-admin-picture {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: contain;
+}
+
+.sidebar-admin-picture img {
+  height: 3.5rem;
+  width: 100%;
+  background-size: cover;
+}
+
+.sidebar-menu {
+  padding: 20px 0;
+  overflow-y: auto;
+  height: calc(100vh - 65px);
+}
+
+.menu-item {
+  margin-bottom: 5px;
+}
+
+.menu-link {
+  font-size: larger;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  color: var(--textcolor);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.menu-link:hover,
+.menu-link.active {
+  background-color: rgba(93, 92, 92, 0.1);
+}
+
+.menu-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: opacity 0.3s ease;
+}
+
+@media (min-width: 768px) {
+  .sidebar {
+    width: 35%;
+  }
+
+  #navbarMobile {
+    height: 5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  #navLogout-button {
+    padding-right: 10px;
+  }
+  .sidebar {
+    width: 20%;
+  }
+
+  #actionBar {
+    justify-content: space-between;
+    flex-direction: row;
+  }
+
+  .add-actionBarButton,
+  .edit-actionBarButton,
+  .delete-actionBarButton {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+  }
+  .add-actionBarButton {
+    background-color: var(--successbutton);
+  }
+  .edit-actionBarButton {
+    background-color: var(--editbuttoncolor);
+  }
+  .delete-actionBarButton {
+    background-color: var(--notificationcolor);
+  }
+  .managesearch {
+    width: 16dvw;
+  }
+}
